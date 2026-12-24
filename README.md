@@ -10,22 +10,11 @@ Full Stack Web Developer specializing in the **MERN Stack** and **Next.js**. I b
 
 ### 🛠️ Tech Stack
 
-![Next.js](https://shields.io)
-![React](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
-![Socket.io](https://shields.io)
-![Git](https://shields.io)
-![Vercel](https://shields.io)
-(https://skillicons.dev/icons?inextjs,react,js,ts,tailwind,nodejs,express,mongodb,git,github,vercel)
-
-- **Frontend:** Next.js, React.js, JavaScript (ES6+), TypeScript, Tailwind CSS, HTML5, CSS3
-- **Backend & Databases:** Node.js, Express.js, MongoDB, Mongoose, REST APIs, Socket.IO
-- **Tools & Deployment:** Git, GitHub, Vercel, Postman, Vercel Blob
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | `Next.js` • `React.js` • `JavaScript (ES6+)` • `TypeScript` • `Tailwind CSS` • `HTML5` • `CSS3` |
+| **Backend & DB** | `Node.js` • `Express.js` • `MongoDB` • `Mongoose` • `REST APIs` • `Socket.IO` |
+| **Tools & Cloud** | `Git` • `GitHub` • `Vercel` • `Postman` • `Vercel Blob` |
 
 ---
 
