@@ -10,7 +10,7 @@ Full Stack Web Developer specializing in the **MERN Stack** and **Next.js**. I b
 
 ### 🛠️ Tech Stack
 
-![My Skills](https://skillicons.dev)
+![My Skills](https://skillicons.dev nextjs,react,js,ts,tailwind,nodejs,express,mongodb,git,github,vercel)
 
 - **Frontend:** Next.js, React.js, JavaScript (ES6+), TypeScript, Tailwind CSS, HTML5, CSS3
 - **Backend & Databases:** Node.js, Express.js, MongoDB, Mongoose, REST APIs, Socket.IO
