@@ -1,19 +1,35 @@
-Hi there, I'm Atiqa Bano 👋
+## Hi there, I'm Atiqa Bano 👋
 
-I'm a Full Stack Web Developer specializing in the MERN Stack and Next.js. I build scalable, responsive web applications with clean UI architecture, secure authentication, and structured backend APIs.
-• 🌐 Live Portfolio: https://atiqa-bano.vercel.app/
-• 💼 LinkedIn: https://www.linkedin.com/in/atiqa-bano-23a315387/
-• 📫 Email: atiqabano39@gmail.com
+Full Stack Web Developer specializing in the **MERN Stack** and **Next.js**. I build scalable, responsive web applications with clean UI architecture, secure authentication, and structured backend APIs.
 
-🛠️ Tech Stack
+[![Portfolio](https://shields.io)](https://vercel.app)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Gmail](https://shields.io)](mailto:atiqabano39@gmail.com)
 
-• Frontend: Next.js, React.js, JavaScript (ES6+), TypeScript, Tailwind CSS, HTML5, CSS3
-• Backend & Databases: Node.js, Express.js, MongoDB, Mongoose, REST APIs, Socket.IO
-• Tools & Deployment: Git, GitHub, Vercel, Postman, Vercel Blob
+---
 
-🚀 Featured Projects
+### 🛠️ Tech Stack
 
-• Sahulat — Three-role full-stack service booking platform (MERN + Socket.IO) → https://final-hackathon-2026-fqw9.vercel.app
-• Invento — Smart stock & business management system with role-based access & CSV export → https://nex-build-invento.vercel.app/login
-• Resume Builder — Full-stack Next.js resume generator with cloud uploads & PDF export → https://resume-builder-five-virid.vercel.app/
-• NOIRÉ — Full-stack library management system built with Next.js & MongoDB → https://library-management-ten-gules.vercel.app/
+![My Skills](https://skillicons.dev)
+
+- **Frontend:** Next.js, React.js, JavaScript (ES6+), TypeScript, Tailwind CSS, HTML5, CSS3
+- **Backend & Databases:** Node.js, Express.js, MongoDB, Mongoose, REST APIs, Socket.IO
+- **Tools & Deployment:** Git, GitHub, Vercel, Postman, Vercel Blob
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Live Demo |
+| :--- | :--- | :--- |
+| **Sahulat** | Three-role service booking platform (Customer, Provider, Admin) with real-time Socket.IO & wallet | [Live App ↗](https://vercel.app) |
+| **Invento** | Smart stock & business management system with role-based access, low-stock alerts & CSV export | [Live App ↗](https://vercel.app) |
+| **Resume Builder** | Full-stack Next.js resume generator with templates, Vercel Blob photo uploads & PDF export | [Live App ↗](https://vercel.app) |
+| **NOIRÉ** | Full-stack library management system with book catalog, search/filter & issue/return workflows | [Live App ↗](https://vercel.app) |
+
+---
+
+### 💼 Experience & Highlights
+- **Web Development Intern @ NexBuild** — Built full-stack inventory workflows with React, Node.js, and MongoDB
+- **Founder @ Twist & Shine** — Managed business operations, client relations, and brand collaborations
+- **Certifications:** SMIT Modern Web & App Development • AI FemHack-2026 • Cisco Cybersecurity • Git & GitHub Essentials
