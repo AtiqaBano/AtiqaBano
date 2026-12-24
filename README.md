@@ -2,9 +2,9 @@
 
 Full Stack Web Developer specializing in the **MERN Stack** and **Next.js**. I build scalable, responsive web applications with clean UI architecture, secure authentication, and structured backend APIs.
 
-[![Portfolio](https://shields.io)](https://vercel.app)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:atiqabano39@gmail.com)
+- 🌐 **Portfolio:** https://atiqa-bano.vercel.app
+- 💼 **LinkedIn:**  https://www.linkedin.com/in/atiqa-bano-23a315387/
+- 📫 **Email:** atiqabano39@gmail.com
 
 ---
 
@@ -22,10 +22,10 @@ Full Stack Web Developer specializing in the **MERN Stack** and **Next.js**. I b
 
 | Project | Description | Live Demo |
 | :--- | :--- | :--- |
-| **Sahulat** | Three-role service booking platform (Customer, Provider, Admin) with real-time Socket.IO & wallet | [Live App ↗](https://vercel.app) |
-| **Invento** | Smart stock & business management system with role-based access, low-stock alerts & CSV export | [Live App ↗](https://vercel.app) |
-| **Resume Builder** | Full-stack Next.js resume generator with templates, Vercel Blob photo uploads & PDF export | [Live App ↗](https://vercel.app) |
-| **NOIRÉ** | Full-stack library management system with book catalog, search/filter & issue/return workflows | [Live App ↗](https://vercel.app) |
+| **Sahulat** | Three-role service booking platform (Customer, Provider, Admin) with real-time Socket.IO & wallet | https://vercel.app |
+| **Invento** | Smart stock & business management system with role-based access, low-stock alerts & CSV export | https://vercel.app |
+| **Resume Builder** | Full-stack Next.js resume generator with templates, Vercel Blob photo uploads & PDF export | https://vercel.app |
+| **NOIRÉ** | Full-stack library management system with book catalog, search/filter & issue/return workflows | https://vercel.app |
 
 ---
 
