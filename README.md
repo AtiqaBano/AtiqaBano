@@ -22,10 +22,10 @@ Full Stack Web Developer specializing in the **MERN Stack** and **Next.js**. I b
 
 | Project | Description | Live Demo |
 | :--- | :--- | :--- |
-| **Sahulat** | Three-role service booking platform (Customer, Provider, Admin) with real-time Socket.IO & wallet | https://vercel.app |
-| **Invento** | Smart stock & business management system with role-based access, low-stock alerts & CSV export | https://vercel.app |
-| **Resume Builder** | Full-stack Next.js resume generator with templates, Vercel Blob photo uploads & PDF export | https://vercel.app |
-| **NOIRÉ** | Full-stack library management system with book catalog, search/filter & issue/return workflows | https://vercel.app |
+| **Sahulat** | Three-role service booking platform (Customer, Provider, Admin) with real-time Socket.IO & wallet | https://final-hackathon-2026-fqw9.vercel.app |
+| **Invento** | Smart stock & business management system with role-based access, low-stock alerts & CSV export | https://nex-build-invento.vercel.app |
+| **Resume Builder** | Full-stack Next.js resume generator with templates, Vercel Blob photo uploads & PDF export | https://resume-builder-five-virid.vercel.app/ |
+| **NOIRÉ** | Full-stack library management system with book catalog, search/filter & issue/return workflows | https://library-management-ten-gules.vercel.app/ |
 
 ---
 
